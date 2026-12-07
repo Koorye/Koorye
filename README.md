@@ -8,7 +8,11 @@
 
 **Embodied Intelligence Researcher** at **Beijing Academy of Artificial Intelligence (BAAI)**. I received my M.Eng. in Computer Science and Technology from the **University of Electronic Science and Technology of China (UESTC)**.
 
-My research focuses on large-scale manipulation data and embodied foundation models: intent-aware egocentric and bimanual datasets, vision-language-action adaptation, and vision-language model transfer. I have authored **7 papers**, including **CVPR**, **ICLR**, **ICRA**, and **IJCV**, with **300+ citations**; my released datasets are used by **360+ institutions** and have surpassed **100,000,000 cumulative downloads**.
+My research focuses on large-scale manipulation data and embodied foundation models: intent-aware egocentric and bimanual datasets, vision-language-action adaptation, and vision-language model transfer.
+
+I have published **7 papers**, including **CVPR**, **ICLR**, **ICRA**, and **IJCV**, and I am first or co-first author of **six** of them. I led the **51-author HumanCOIN** and **84-author RoboCOIN** projects.
+
+My papers have received over **300** citations, and my released datasets are used by **360+ institutions** and have surpassed **100,000,000** cumulative downloads. I have been invited to review for **NeurIPS**, **ICLR**, and **TPAMI**.
 
 <p>
   <a href="https://koorye.github.io/home/">Homepage</a> ·
@@ -60,23 +64,25 @@ Current work centers on **HumanCOIN** (12,500 hours of egocentric manipulation d
 ## Experience
 
 <img src="logos/baai.png" height="40" align="middle" alt="BAAI logo" />&nbsp;**Embodied Intelligence Researcher** · Beijing Academy of Artificial Intelligence (BAAI) · *Jun 2026 – Present*<br>
-Lead HumanCOIN and research on efficient VLA learning, with a focus on intent-aware manipulation data.
+Lead HumanCOIN and research on efficient VLA learning, with a focus on intent-aware manipulation data.<br>
+**Project lead:** HumanCOIN (51 authors); RoboCOIN (84 authors).
 
 <img src="logos/baai.png" height="40" align="middle" alt="BAAI logo" />&nbsp;**Research Intern** · Beijing Academy of Artificial Intelligence (BAAI) · *Jun 2025 – Jun 2026*<br>
-Led RoboCOIN (20 institutions, 15 embodiments, 180K+ demonstrations); research on Embodied Intelligence and VLA models.
+Led **RoboCOIN** (84 authors; 20 institutions, 15 embodiments, 180K+ demonstrations); research on Embodied Intelligence and VLA models.
 
 ## Education
 
 <img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;**M.Eng. in Computer Science and Technology** · University of Electronic Science and Technology of China (UESTC) · *Sep 2023 – Jun 2026*<br>
-Rank 6/454 · National Scholarship (2024) · Sichuan Outstanding Graduate (2026)
+Rank 6/454 · National Scholarship (2024) · Sichuan Outstanding Graduate (2026)<br>
+**Publications:** First/co-first author: PCD (ICLR 2026), InSpire (ICRA 2026), Skip Tuning (CVPR 2025), DePT (CVPR 2024); second author: CaPT (IJCV 2026)
 
 <img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;**B.Eng. in Software Engineering** · University of Electronic Science and Technology of China (UESTC) · *Sep 2019 – Jun 2023*<br>
 Rank 18/181 · Outstanding Graduate (2023) · "Shiqiang" Special Scholarship (2022)
 
 ## Publications
 
-🤖 **HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation**<br>
-*2026*<br>
+**HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation**<br>
+*2026* · **First author · Project lead** · 51 authors<br>
 12,500 hours of egocentric manipulation data across 38 scene classes, built with 30 institutions; includes gaze, sEMG, and EEG intent tiers.<br>
 [Project](https://flagopen.github.io/HumanCOIN/) · [arXiv](https://arxiv.org/abs/2611.26434) · [PDF](https://arxiv.org/pdf/2611.26434) · [Code](https://github.com/FlagOpen/HumanCOIN/)
 
@@ -88,8 +94,8 @@ Rank 18/181 · Outstanding Graduate (2023) · "Shiqiang" Special Scholarship (20
 **TL;DR** — A 12,500-hour egocentric manipulation dataset across 38 scene classes and 30 institutions, with synchronized gaze, sEMG, and EEG signals for intent-aware embodied learning.
 </details>
 
-🤖 **RoboCOIN: An Open-Sourced Bimanual Robotic Data Collection for Integrated Manipulation**<br>
-*2025*<br>
+**RoboCOIN: An Open-Sourced Bimanual Robotic Data Collection for Integrated Manipulation**<br>
+*2025* · **Co-first author (1st) · Project lead** · 84 authors<br>
 Open-source bimanual dataset with 15 embodiments and 180K+ demonstrations, built with 20 institutions; used by 360+ institutions, with 100M+ cumulative downloads across released datasets.<br>
 [Project](https://flagopen.github.io/RoboCOIN/) · [arXiv](https://arxiv.org/abs/2511.17441) · [PDF](https://arxiv.org/pdf/2511.17441) · [Code](https://github.com/FlagOpen/RoboCOIN/)
 
@@ -101,7 +107,8 @@ Open-source bimanual dataset with 15 embodiments and 180K+ demonstrations, built
 **TL;DR** — An open-source bimanual manipulation dataset with 15 embodiments and 180K+ demonstrations, with hierarchical skill annotations and 360+ institutional users.
 </details>
 
-🤖 **[ICLR 2026]** **Policy Contrastive Decoding for Robotic Foundation Models**<br>
+**[ICLR 2026]** **Policy Contrastive Decoding for Robotic Foundation Models**<br>
+**First author** · 7 authors<br>
 Training-free policy contrastive decoding across VLA models; +8%–41% gains on multiple backbones.<br>
 [Project](https://koorye.github.io/PCD) · [arXiv](https://arxiv.org/abs/2505.13255) · [PDF](https://arxiv.org/pdf/2505.13255) · [Code](https://github.com/Koorye/PCD/)
 
@@ -113,7 +120,8 @@ Training-free policy contrastive decoding across VLA models; +8%–41% gains on 
 **TL;DR** — A training-free decoding method that contrasts policy distributions across VLA architectures, improving performance by 8–41% without additional training.
 </details>
 
-🤖 **[ICRA 2026]** **InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning**<br>
+**[ICRA 2026]** **InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning**<br>
+**Co-first author (2nd)** · 7 authors<br>
 Intrinsic spatial reasoning reduces spurious VLA correlations; +6.2% on seen and +10% on unseen tasks.<br>
 [Project](https://koorye.github.io/Inspire) · [arXiv](https://arxiv.org/abs/2505.13888) · [PDF](https://arxiv.org/pdf/2505.13888) · [Code](https://github.com/Koorye/Inspire/)
 
@@ -125,7 +133,8 @@ Intrinsic spatial reasoning reduces spurious VLA correlations; +6.2% on seen and
 **TL;DR** — An intrinsic spatial reasoning approach for VLA models that reduces spurious correlations and improves seen (+6.2%) and unseen (+10%) task performance.
 </details>
 
-🖼️ **[CVPR 2025]** **Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves**<br>
+**[CVPR 2025]** **Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves**<br>
+**First author** · 6 authors<br>
 Parameter-free VLM adaptation: +1.04% accuracy, 15× faster, and 6.4× lower memory footprint.<br>
 [Project](https://koorye.github.io/SkipTuning/) · [arXiv](https://arxiv.org/abs/2412.11509) · [PDF](https://arxiv.org/pdf/2412.11509) · [Code](https://github.com/Koorye/SkipTuning)
 
@@ -137,7 +146,8 @@ Parameter-free VLM adaptation: +1.04% accuracy, 15× faster, and 6.4× lower mem
 **TL;DR** — A parameter-free adaptation method that turns pre-trained VLMs into effective and efficient adapters, improving accuracy while reducing inference time and memory.
 </details>
 
-🖼️ **[IJCV 2026]** **A Closer Look at Conditional Prompt Tuning for Vision-Language Models**<br>
+**[IJCV 2026]** **A Closer Look at Conditional Prompt Tuning for Vision-Language Models**<br>
+**Second author** · 6 authors<br>
 Conditional prompt tuning for VLMs; +3.49% over the prior state of the art.<br>
 [arXiv](https://arxiv.org/abs/2506.23856) · [PDF](https://arxiv.org/pdf/2506.23856) · [Code](https://github.com/Koorye/CaPT/)
 
@@ -149,7 +159,8 @@ Conditional prompt tuning for VLMs; +3.49% over the prior state of the art.<br>
 **TL;DR** — A conditional prompt tuning method for VLMs that fixes key limitations of prior conditional PT and improves the state of the art by 3.49%.
 </details>
 
-🖼️ **[CVPR 2024]** **DePT: Decoupled Prompt Tuning**<br>
+**[CVPR 2024]** **DePT: Decoupled Prompt Tuning**<br>
+**Co-first author (2nd)** · 5 authors<br>
 Plug-and-play decoupled prompt tuning; +0.67%–2.65% over prompt-tuning baselines.<br>
 [Project](https://koorye.github.io/DePT/) · [arXiv](https://arxiv.org/abs/2309.07439) · [PDF](https://arxiv.org/pdf/2309.07439) · [Code](https://github.com/Koorye/DePT/)
 

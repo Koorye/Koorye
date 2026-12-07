@@ -8,7 +8,11 @@
 
 **具身智能研究员**，任职于**北京智源人工智能研究院（BAAI）**，硕士毕业于**电子科技大学计算机科学与技术**专业。
 
-我的研究聚焦大规模机器人操作数据与具身基础模型：第一人称与双臂数据集的意图感知采集、视觉-语言-动作模型适配，以及视觉语言模型的高效迁移。已发表 **7 篇论文**，其中包括 **CVPR**、**ICLR**、**ICRA**、**IJCV**，引用 **300+**；开源数据集被 **360+ 家机构**使用，累计下载 **1 亿+**。
+我的研究聚焦大规模机器人操作数据与具身基础模型：第一人称与双臂数据集的意图感知采集、视觉-语言-动作模型适配，以及视觉语言模型的高效迁移。
+
+我已发表 **7 篇论文**，包括 **CVPR**、**ICLR**、**ICRA**、**IJCV**，其中 **6 篇**为第一或共同第一作者。我担任了 **51 位作者的 HumanCOIN** 与 **84 位作者的 RoboCOIN** 项目负责人。
+
+论文引用量超 **300** 次，开源数据集已被全球 **360** 余家机构使用，累计下载量超 **1 亿** 次。受邀担任 **NeurIPS**、**ICLR**、**TPAMI** 等国际会议及期刊审稿人。
 
 <p>
   <a href="https://koorye.github.io/home/">个人主页</a> ·
@@ -60,23 +64,25 @@
 ## 工作经历
 
 <img src="logos/baai.png" height="40" align="middle" alt="BAAI logo" />&nbsp;**具身智能研究员** · 北京智源人工智能研究院（BAAI） · *2026.06 – 至今*<br>
-主导 HumanCOIN，研究 VLA 的高效学习范式，重点关注意图感知的机器人操作数据。
+主导 HumanCOIN，研究 VLA 的高效学习范式，重点关注意图感知的机器人操作数据。<br>
+**项目负责人：** HumanCOIN（51 位作者）；RoboCOIN（84 位作者）。
 
 <img src="logos/baai.png" height="40" align="middle" alt="BAAI logo" />&nbsp;**研究实习生** · 北京智源人工智能研究院（BAAI） · *2025.06 – 2026.06*<br>
-主导 RoboCOIN（20 家机构、15 个本体、18 万+ 演示数据）；从事具身智能与 VLA 研究。
+主导 **RoboCOIN**（84 位作者；20 家机构、15 个本体、18 万+ 演示数据）；从事具身智能与 VLA 研究。
 
 ## 教育经历
 
 <img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;**计算机科学与技术 · 学术硕士** · 电子科技大学（UESTC） · *2023.09 – 2026.06*<br>
-排名 6/454 · 国家奖学金（2024） · 四川省优秀毕业生（2026）
+排名 6/454 · 国家奖学金（2024） · 四川省优秀毕业生（2026）<br>
+**论文发表：** 第一/共同第一作者：PCD (ICLR 2026)、InSpire (ICRA 2026)、Skip Tuning (CVPR 2025)、DePT (CVPR 2024)；第二作者：CaPT (IJCV 2026)
 
 <img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;**软件工程 · 工学学士** · 电子科技大学（UESTC） · *2019.09 – 2023.06*<br>
 排名 18/181 · 优秀毕业生（2023） · “世强”专项奖学金（2022）
 
 ## 发表论文
 
-🤖 **HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation**<br>
-*2026*<br>
+**HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation**<br>
+*2026* · **第一作者 · 项目负责人** · 51 位作者<br>
 12,500 小时第一人称操作数据，覆盖 38 个场景类别，由 30 家机构联合构建；包含注视、表面肌电与脑电三层意图信号。<br>
 [项目主页](https://flagopen.github.io/HumanCOIN/) · [arXiv](https://arxiv.org/abs/2611.26434) · [PDF](https://arxiv.org/pdf/2611.26434) · [代码](https://github.com/FlagOpen/HumanCOIN/)
 
@@ -88,8 +94,8 @@
 **TL;DR** — 12,500 小时第一人称操作数据集，覆盖 38 个场景类别与 30 家机构，包含同步的注视、表面肌电与脑电信号，用于意图感知的具身学习。
 </details>
 
-🤖 **RoboCOIN: An Open-Sourced Bimanual Robotic Data Collection for Integrated Manipulation**<br>
-*2025*<br>
+**RoboCOIN: An Open-Sourced Bimanual Robotic Data Collection for Integrated Manipulation**<br>
+*2025* · **共同第一作者（第一）· 项目负责人** · 84 位作者<br>
 开源双臂机器人数据集，涵盖 15 个本体与 18 万+ 演示数据，由 20 家机构联合构建；已被 360+ 家机构使用，发布的数据集累计下载量超过 1 亿次。<br>
 [项目主页](https://flagopen.github.io/RoboCOIN/) · [arXiv](https://arxiv.org/abs/2511.17441) · [PDF](https://arxiv.org/pdf/2511.17441) · [代码](https://github.com/FlagOpen/RoboCOIN/)
 
@@ -101,7 +107,8 @@
 **TL;DR** — 开源双臂操作数据集，涵盖 15 个本体、18 万+ 演示与层次化技能标注，已被 360+ 家机构使用。
 </details>
 
-🤖 **[ICLR 2026]** **Policy Contrastive Decoding for Robotic Foundation Models**<br>
+**[ICLR 2026]** **Policy Contrastive Decoding for Robotic Foundation Models**<br>
+**第一作者** · 7 位作者<br>
 面向多种 VLA 架构的免训练策略对比解码，无需训练即可获得 +8%–41% 的性能提升。<br>
 [项目主页](https://koorye.github.io/PCD) · [arXiv](https://arxiv.org/abs/2505.13255) · [PDF](https://arxiv.org/pdf/2505.13255) · [代码](https://github.com/Koorye/PCD/)
 
@@ -113,7 +120,8 @@
 **TL;DR** — 一种免训练的策略对比解码方法，在多种 VLA 架构上通过对比策略分布获得 8%–41% 的性能提升。
 </details>
 
-🤖 **[ICRA 2026]** **InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning**<br>
+**[ICRA 2026]** **InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning**<br>
+**共同第一作者（第二）** · 7 位作者<br>
 引入内在空间推理减轻 VLA 的虚假相关性，在可见任务上提升 +6.2%、未见任务上提升 +10%。<br>
 [项目主页](https://koorye.github.io/Inspire) · [arXiv](https://arxiv.org/abs/2505.13888) · [PDF](https://arxiv.org/pdf/2505.13888) · [代码](https://github.com/Koorye/Inspire/)
 
@@ -125,7 +133,8 @@
 **TL;DR** — 为 VLA 模型引入内在空间推理，减轻虚假相关性，在可见任务上提升 +6.2%、未见任务上提升 +10%。
 </details>
 
-🖼️ **[CVPR 2025]** **Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves**<br>
+**[CVPR 2025]** **Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves**<br>
+**第一作者** · 6 位作者<br>
 无需额外参数的 VLM 适配方法：+1.04% 精度、15× 加速、6.4× 内存效率。<br>
 [项目主页](https://koorye.github.io/SkipTuning/) · [arXiv](https://arxiv.org/abs/2412.11509) · [PDF](https://arxiv.org/pdf/2412.11509) · [代码](https://github.com/Koorye/SkipTuning)
 
@@ -137,7 +146,8 @@
 **TL;DR** — 一种无参数适配方法，将预训练 VLM 转化为高效适配器，在提升精度的同时降低推理时间与内存。
 </details>
 
-🖼️ **[IJCV 2026]** **A Closer Look at Conditional Prompt Tuning for Vision-Language Models**<br>
+**[IJCV 2026]** **A Closer Look at Conditional Prompt Tuning for Vision-Language Models**<br>
+**第二作者** · 6 位作者<br>
 面向 VLM 的文本条件提示调优，相较此前条件 PT 最优方法提升 +3.49%。<br>
 [arXiv](https://arxiv.org/abs/2506.23856) · [PDF](https://arxiv.org/pdf/2506.23856) · [代码](https://github.com/Koorye/CaPT/)
 
@@ -149,7 +159,8 @@
 **TL;DR** — 面向 VLM 的条件提示调优方法，解决已有条件 PT 的关键问题，并将最优结果提升 +3.49%。
 </details>
 
-🖼️ **[CVPR 2024]** **DePT: Decoupled Prompt Tuning**<br>
+**[CVPR 2024]** **DePT: Decoupled Prompt Tuning**<br>
+**共同第一作者（第二）** · 5 位作者<br>
 即插即用的解耦提示调优方法，在多种提示调优基线上普遍提升 +0.67%–2.65%。<br>
 [项目主页](https://koorye.github.io/DePT/) · [arXiv](https://arxiv.org/abs/2309.07439) · [PDF](https://arxiv.org/pdf/2309.07439) · [代码](https://github.com/Koorye/DePT/)
 
