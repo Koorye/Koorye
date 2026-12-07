@@ -63,11 +63,11 @@
 
 ## 工作经历
 
-<img src="logos/baai.png" height="40" align="middle" alt="BAAI logo" />&nbsp;**具身智能研究员** · 北京智源人工智能研究院（BAAI） · *2026.06 – 至今*<br>
+<img src="logos/baai-2026.png" height="40" align="middle" alt="BAAI logo" />&nbsp;**具身智能研究员** · 北京智源人工智能研究院（BAAI） · *2026.06 – 至今*<br>
 主导 HumanCOIN，研究 VLA 的高效学习范式，重点关注意图感知的机器人操作数据。<br>
 **项目负责人：** HumanCOIN（51 位作者）；RoboCOIN（84 位作者）。
 
-<img src="logos/baai.png" height="40" align="middle" alt="BAAI logo" />&nbsp;**研究实习生** · 北京智源人工智能研究院（BAAI） · *2025.06 – 2026.06*<br>
+<img src="logos/baai-2026.png" height="40" align="middle" alt="BAAI logo" />&nbsp;**研究实习生** · 北京智源人工智能研究院（BAAI） · *2025.06 – 2026.06*<br>
 主导 **RoboCOIN**（84 位作者；20 家机构、15 个本体、18 万+ 演示数据）；从事具身智能与 VLA 研究。
 
 ## 教育经历
