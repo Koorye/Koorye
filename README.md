@@ -63,11 +63,11 @@ Current work centers on **HumanCOIN** (12,500 hours of egocentric manipulation d
 
 ## Experience
 
-<img src="logos/baai-2026.png" height="40" align="middle" alt="BAAI logo" />&nbsp;**Embodied Intelligence Researcher** · Beijing Academy of Artificial Intelligence (BAAI) · *Jun 2026 – Present*<br>
+<img src="logos/baai-2026.png" height="40" align="middle" alt="BAAI logo" />&nbsp;&nbsp;&nbsp;**Embodied Intelligence Researcher** · Beijing Academy of Artificial Intelligence (BAAI) · *Jun 2026 – Present*<br>
 Lead HumanCOIN and research on efficient VLA learning, with a focus on intent-aware manipulation data.<br>
 **Project lead:** HumanCOIN (51 authors); RoboCOIN (84 authors).
 
-<img src="logos/baai-2026.png" height="40" align="middle" alt="BAAI logo" />&nbsp;**Research Intern** · Beijing Academy of Artificial Intelligence (BAAI) · *Jun 2025 – Jun 2026*<br>
+<img src="logos/baai-2026.png" height="40" align="middle" alt="BAAI logo" />&nbsp;&nbsp;&nbsp;**Research Intern** · Beijing Academy of Artificial Intelligence (BAAI) · *Jun 2025 – Jun 2026*<br>
 Led **RoboCOIN** (84 authors; 20 institutions, 15 embodiments, 180K+ demonstrations); research on Embodied Intelligence and VLA models.
 
 ## Education
