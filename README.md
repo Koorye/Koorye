@@ -72,11 +72,11 @@ Led **RoboCOIN** (84 authors; 20 institutions, 15 embodiments, 180K+ demonstrati
 
 ## Education
 
-<img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;**M.Eng. in Computer Science and Technology** · University of Electronic Science and Technology of China (UESTC) · *Sep 2023 – Jun 2026*<br>
+<img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;&nbsp;&nbsp;**M.Eng. in Computer Science and Technology** · University of Electronic Science and Technology of China (UESTC) · *Sep 2023 – Jun 2026*<br>
 Rank 6/454 · National Scholarship (2024) · Sichuan Outstanding Graduate (2026)<br>
 **Publications:** First/co-first author: PCD (ICLR 2026), InSpire (ICRA 2026), Skip Tuning (CVPR 2025), DePT (CVPR 2024); second author: CaPT (IJCV 2026)
 
-<img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;**B.Eng. in Software Engineering** · University of Electronic Science and Technology of China (UESTC) · *Sep 2019 – Jun 2023*<br>
+<img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;&nbsp;&nbsp;**B.Eng. in Software Engineering** · University of Electronic Science and Technology of China (UESTC) · *Sep 2019 – Jun 2023*<br>
 Rank 18/181 · Outstanding Graduate (2023) · "Shiqiang" Special Scholarship (2022)
 
 ## Publications

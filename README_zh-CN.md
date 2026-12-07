@@ -72,11 +72,11 @@
 
 ## 教育经历
 
-<img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;**计算机科学与技术 · 学术硕士** · 电子科技大学（UESTC） · *2023.09 – 2026.06*<br>
+<img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;&nbsp;&nbsp;**计算机科学与技术 · 学术硕士** · 电子科技大学（UESTC） · *2023.09 – 2026.06*<br>
 排名 6/454 · 国家奖学金（2024） · 四川省优秀毕业生（2026）<br>
 **论文发表：** 第一/共同第一作者：PCD (ICLR 2026)、InSpire (ICRA 2026)、Skip Tuning (CVPR 2025)、DePT (CVPR 2024)；第二作者：CaPT (IJCV 2026)
 
-<img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;**软件工程 · 工学学士** · 电子科技大学（UESTC） · *2019.09 – 2023.06*<br>
+<img src="logos/uestc.png" height="40" align="middle" alt="UESTC logo" />&nbsp;&nbsp;&nbsp;**软件工程 · 工学学士** · 电子科技大学（UESTC） · *2019.09 – 2023.06*<br>
 排名 18/181 · 优秀毕业生（2023） · “世强”专项奖学金（2022）
 
 ## 发表论文
